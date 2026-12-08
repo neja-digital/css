@@ -99,6 +99,8 @@ on the element (or any parent) to change it. `@neja-digital/react-ui` sets these
 | `--overlay-opacity`, `--content-blur` | hero overlay opacity and content blur | `0.4`, `none` |
 | `--navbar-*` | navbar (see the comment at the top of `components/navbar.css`) | `--navbar-color` defaults to `--primary` |
 
+`.nj-button` works on both `<button>` (actions) and `<a>` (navigation, e.g. react-ui's `NJButtonLink`); both render the same box.
+
 ## Design tokens
 
 - **Spacing:** `--spacer-3xs` to `--spacer-3xl`, in rem (2px to 64px at the default font size).
