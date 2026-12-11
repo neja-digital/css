@@ -7,3 +7,11 @@
   font-size: var(--text-md);
   cursor: pointer;
 }
+
+a.nj-button {
+  display: inline-block;
+  box-sizing: border-box;
+  line-height: normal;
+  text-align: center;
+  text-decoration: none;
+}
